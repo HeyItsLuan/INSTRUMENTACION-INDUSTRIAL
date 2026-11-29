@@ -57,7 +57,7 @@ A quarter-bridge Wheatstone configuration (single active sensor **R₄**) was im
 * **K = R₁ / R₃ = 22 kΩ / 23 kΩ ≈ 0.956**
 
 <p align="center">
-  <img src="images/wheatstone_bridge.png" alt="Wheatstone bridge schematic" width="500">
+  <img src="images/wheatstone_bridge.png" alt="Wheatstone bridge schematic" width="200">
 </p>
 
 ### 3.2. Impedance Matching (`LM324AD`)
