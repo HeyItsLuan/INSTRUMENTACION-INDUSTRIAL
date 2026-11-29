@@ -41,7 +41,7 @@ The sensor operates on the principle of a strain gauge: when flexed under a load
 * **Baseline response:** At rest (`0 g`), the gauge has a resistance of **`23.500 kΩ`**, reaching **`24.402 kΩ`** at `100 g` and **`24.428 kΩ`** at `110 g`.
 
 <p align="center">
-  <img src="images/strain_gauge.jpg" alt="Homemade graphite strain gauge and insulated version" width="600">
+  <img src="images/strain_gauge.png" alt="Homemade graphite strain gauge and insulated version" width="600">
 </p>
 
 ---
